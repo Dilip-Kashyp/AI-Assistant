@@ -3,3 +3,5 @@ PyWhatKit_DB.txt
 .idea
 venv
 __pycache__
+config.bat
+node_modules

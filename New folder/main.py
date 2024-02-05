@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 import datetime
 import speech_recognition as mic
 import pyttsx3
